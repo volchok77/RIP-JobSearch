@@ -48,3 +48,4 @@ CREATE TABLE IF NOT EXISTS event_outbox (
     application_id bigint NOT NULL REFERENCES applications(id),
     payload text NOT NULL
 );
+CREATE INDEX IF NOT EXISTS catalog_events_person ON catalog_events(candidate_id, seq);

@@ -23,7 +23,8 @@ public class EventFeed {
 
     // В SQL подставляются только фиксированные имена из перечисления.
     public enum Scope {
-        VACANCY("vacancies", "vacancy_id");
+        VACANCY("vacancies", "vacancy_id"),
+        CANDIDATE("candidates", "candidate_id");
 
         final String table;
         final String column;
